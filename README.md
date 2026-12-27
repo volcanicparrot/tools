@@ -3,4 +3,4 @@ This contains an application for the most basic apps that you require in your da
 
 ## License
 
-This project is licensed under the [Volcanic Parrot Attribution-NonCommercial License](LICENSE). Commercial use is prohibited. Copies and derivative versions must include attribution to the [original source](https://github.com/volcanicparrot/tools) and remain noncommercial.
+This project is licensed under the [MIT License](LICENSE).
